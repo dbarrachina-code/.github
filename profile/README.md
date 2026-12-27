@@ -12,6 +12,8 @@ Open one and play, on a phone, a tablet or a computer. Nothing to sign up for.
 
 Every game is in English and Spanish. See them all at **[dbarrachina-code.github.io](https://dbarrachina-code.github.io/)**.
 
+<sub>© 2026 dbarrachina-code. All rights reserved. Free to play, not for commercial use. Personal project, shared as is, with no warranty or support. It may change or disappear at any time.</sub>
+
 ---
 
 [English](#games-to-play-in-your-browser) · **Español**
@@ -27,3 +29,5 @@ Every game is in English and Spanish. See them all at **[dbarrachina-code.github
 | **[Jugar](https://dbarrachina-code.github.io/patito-games/?lang=es)** · [Código](https://github.com/dbarrachina-code/patito-games) | **[Jugar](https://dbarrachina-code.github.io/plonk-town/?lang=es)** · [Código](https://github.com/dbarrachina-code/plonk-town) | **[Jugar](https://dbarrachina-code.github.io/que-viene-la-bruja/)** · [Código](https://github.com/dbarrachina-code/que-viene-la-bruja) |
 
 Todos los juegos están en español y en inglés. Los tienes todos en **[dbarrachina-code.github.io/es](https://dbarrachina-code.github.io/es/)**.
+
+<sub>© 2026 dbarrachina-code. Todos los derechos reservados. Gratis para jugar, prohibido el uso comercial. Proyecto personal, se ofrece tal cual, sin garantía ni soporte. Puede cambiar o desaparecer en cualquier momento.</sub>
